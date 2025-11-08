@@ -36,17 +36,6 @@ Copy code
 
 ---
 
-This version:  
-- **Keeps the anime vibe** with the quote and “illusion” theme  
-- Clearly states it’s **educational / research only**  
-- Avoids any words that could make it sound illegal  
-- Still looks **professional and fun**  
-
----
-
-If you want, I can also **write a “short one-paragraph version” for the GitHub homepage** that’s punchy, safe, and immediately grabs attention — perfect for users scrolling through your repo.  
-
-Do you want me to do that too?
 
 
 
